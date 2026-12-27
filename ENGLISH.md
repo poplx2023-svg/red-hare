@@ -1,8 +1,8 @@
 # Red Hare · Three Kingdoms
 
-**[Play in English](https://poplx2023-svg.github.io/red-hare/#en) · [Watch 8 seconds of gameplay](https://poplx2023-svg.github.io/red-hare/ride.mp4) · [Download one HTML file](https://github.com/poplx2023-svg/red-hare/raw/refs/heads/play/docs/index.html) · [中文](README.md)**
+**[Play in English](https://poplx2023-svg.github.io/red-hare/#en) · [Watch 8 seconds of gameplay](https://poplx2023-svg.github.io/red-hare/ride.mp4) · [Download one HTML file](https://poplx2023-svg.github.io/red-hare/download.html) · [中文](README.md)**
 
-[![Lü Bu and Red Hare kicking up spray at the ford](media/river.jpg)](https://poplx2023-svg.github.io/red-hare/#en)
+[![Lü Bu and Red Hare kicking up spray at the ford](docs/river.jpg)](https://poplx2023-svg.github.io/red-hare/#en)
 
 Ride as Lü Bu across the Central Plains. The browser builds the horse, armour, armies, villages and river from code. It synthesizes the hoofbeats, wind and clashes of steel as you play. The 1.52 MB file includes Three.js and runs offline.
 

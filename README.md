@@ -4,9 +4,9 @@
 
 Ride as Lü Bu in a 1.52 MB Three Kingdoms action RPG. One file, playable offline.
 
-**[在线试玩](https://poplx2023-svg.github.io/red-hare/#zh)　·　[Play in English](https://poplx2023-svg.github.io/red-hare/#en)　·　[8 秒实机 / Watch](https://poplx2023-svg.github.io/red-hare/ride.mp4)　·　[离线下载 / Download](https://github.com/poplx2023-svg/red-hare/raw/refs/heads/play/docs/index.html)**
+**[在线试玩](https://poplx2023-svg.github.io/red-hare/#zh)　·　[Play in English](https://poplx2023-svg.github.io/red-hare/#en)　·　[8 秒实机 / Watch](https://poplx2023-svg.github.io/red-hare/ride.mp4)　·　[离线下载 / Download](https://poplx2023-svg.github.io/red-hare/download.html)**
 
-[![吕布骑赤兔渡过汜水。点击进入游戏。Lü Bu crossing the river on Red Hare.](media/river.jpg)](https://poplx2023-svg.github.io/red-hare/)
+[![吕布骑赤兔渡过汜水。点击进入游戏。Lü Bu crossing the river on Red Hare.](docs/river.jpg)](https://poplx2023-svg.github.io/red-hare/)
 
 [English guide](ENGLISH.md)　·　[我们怎样用 GPT-6.3 制作《赤兔》](MAKING-OF.md)　·　[阅读源码](src/)　·　[测试方法和结果](QA.md)
 
